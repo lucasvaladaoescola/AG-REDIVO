@@ -1,0 +1,16 @@
+# App Cadastro de Usuários
+
+Integrantes:
+- Lucas Valadão
+- Lorena Santana
+- Rainany
+- Giovanna Gomes
+
+Descrição:
+Aplicação mobile desenvolvida em React Native com cadastro e listagem de usuários.
+
+Funcionalidades:
+- Navegação entre telas
+- Cadastro com validação
+- Listagem de usuários
+- Componentes reutilizáveis
